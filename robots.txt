@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://we-regret-to-inform-you.sectools.tw/sitemap.xml
